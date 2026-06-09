@@ -2,6 +2,11 @@
 
 PalServer-Manager is a simple tool to manage and restart your Palworld Dedicated Server via a Discord bot.
 
+## Install
+This project only supports Windows.
+Please download the application from the [Releases](../../releases) page.
+
+
 ## Prerequisites
 
 Before starting, make sure you have Python installed on your system.
